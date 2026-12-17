@@ -1,0 +1,62 @@
+{
+  "info": {
+    "trace_id": "tr-48a23bce48ac3f3d195138a15ea17052",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-17T15:33:35.956Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 1954, \"num_spans\": 1, \"max\": 704, \"p25\": 704, \"p50\": 704, \"p75\": 704}",
+      "mlflow.source.git.commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
+      "mlflow.source.git.branch": "step-2-pipeline",
+      "mlflow.trace.sizeBytes": "1954",
+      "mlflow.traceOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 240, \"output_tokens\": 17}",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.source.name": "/home/alex/Study/ML_LLM/ticket-router/pipeline/run.py",
+      "mlflow.user": "alex",
+      "mlflow.traceInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+      "mlflow.source.git.repoURL": "git@github.com:Hellycat/ticket-router.git",
+      "mlflow.sourceRun": "342c98df863a44348b861f509c6355a0",
+      "mlflow.trace.infoFinalized": "true"
+    },
+    "tags": {
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.artifactLocation": "/home/alex/Study/ML_LLM/ticket-router/mlruns/1/traces/tr-48a23bce48ac3f3d195138a15ea17052/artifacts",
+      "mlflow.traceName": "predict"
+    },
+    "request_preview": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+    "response_preview": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 240, \"output_tokens\": 17}",
+    "execution_duration_ms": 157
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "SKI7zkisPz0ZUTihXqFwUg==",
+        "span_id": "/YsnLVnJyt8=",
+        "parent_span_id": null,
+        "name": "predict",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797521615956287200,
+        "end_time_unix_nano": 1797521616113787339,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-48a23bce48ac3f3d195138a15ea17052\"",
+          "mlflow.spanType": "\"LLM\"",
+          "mlflow.spanInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+          "mlflow.spanOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 240, \"output_tokens\": 17}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}
