@@ -33,7 +33,7 @@ with DAG(
     params={"config": Param("candidate", enum=["baseline", "candidate", "degraded", "light"],
                             description="Какую версию оценить")},
     tags=["llm"],
-):
+) as dag:
     # prepare и evaluate обращаются к Ollama, поэтому повторяются при сбое.
     # Отказ gate - это решение, а не сбой: повтор его не изменит.
     step("prepare", 3) >> step("evaluate", 3) >> step("validate", 0) >> step("publish", 1)
