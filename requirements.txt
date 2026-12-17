@@ -58,7 +58,9 @@ databricks-sdk==0.178.0
 docker==7.2.0
     # via mlflow
 fastapi==0.168.2
-    # via mlflow-skinny
+    # via
+    #   -r requirements.in
+    #   mlflow-skinny
 flask==3.1.3
     # via
     #   flask-cors
@@ -196,9 +198,7 @@ protobuf==7.37.0
     #   mlflow-tracing
     #   opentelemetry-proto
 pyarrow==26.0.1
-    # via
-    #   -c /tmp/claude-1000/s/767968939352/scratchpad/c.txt
-    #   mlflow
+    # via mlflow
 pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
@@ -223,7 +223,9 @@ python-dateutil==4.0.0
     #   matplotlib
     #   pandas
 python-dotenv==1.2.4
-    # via mlflow-skinny
+    # via
+    #   -r requirements.in
+    #   mlflow-skinny
 python-multipart==0.0.36
     # via mlflow-skinny
 pyyaml==6.0.5
@@ -290,7 +292,9 @@ urllib3==2.8.1
     #   docker
     #   requests
 uvicorn==0.58.0
-    # via mlflow-skinny
+    # via
+    #   -r requirements.in
+    #   mlflow-skinny
 wcwidth==0.9.6
     # via prettytable
 werkzeug==3.1.9
