@@ -1,0 +1,21 @@
+id,text,expected,case_type,expected_behavior
+test-21,Status of the card I ordered.,card_arrival,normal,predict
+test-6,Do you know if there is a tracking number for the new card you sent me?,card_arrival,normal,predict
+test-303,Whats the delivery time to the United States?,card_delivery_estimate,normal,predict
+test-290,Does delivery to the US take long?,card_delivery_estimate,normal,predict
+test-383,My card stopped working,card_not_working,normal,predict
+test-373,Can a card stop working?,card_not_working,normal,predict
+test-1823,My card was not accepted.,declined_card_payment,normal,predict
+test-1833,"I finally got my new card and was very excited to use it today. However, my payment kept declining. What is happening?",declined_card_payment,normal,predict
+test-1602,My card payment is still pending.,pending_card_payment,normal,predict
+test-1625,My payment still hasn't processed!,pending_card_payment,normal,predict
+test-2107,My account shows the card payment cancelled.,reverted_card_payment,normal,predict
+test-2116,My transaction to pay for an item was returned to my account.,reverted_card_payment,normal,predict
+test-2035,How can I check the source of my fund?,other,normal,predict
+test-3028,which kind of documentation do I need for identity check?,other,normal,predict
+test-395,My card doesn't accept any transaction at all. What's wrong??,card_not_working,borderline,predict
+test-1835,My card didn't work in one of the shops.,declined_card_payment,borderline,predict
+test-2106,I bought something and the money appeared back into my account? Why?,reverted_card_payment,borderline,predict
+invalid-empty,,,invalid,reject
+invalid-spaces,   ,,invalid,reject
+invalid-long,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,,invalid,reject

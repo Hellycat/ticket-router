@@ -1,0 +1,9 @@
+# Пороги реакции. Окно: последние N записей одной версии.
+requests_window: 100
+feedback_window: 50
+# Доля ответов 5xx.
+errors_5xx: {investigate: 0.02, rollback: 0.10}
+# p95 времени ответа, мс. Отклонённые запросы (422) не входят: до LLM они не доходят.
+latency_p95_ms: {investigate: 2000, rollback: 5000}
+# Доля ответов, исправленных оператором. 40% исправлений = accuracy 0.60 на проверенных ответах.
+corrections: {investigate: 0.25, rollback: 0.40}

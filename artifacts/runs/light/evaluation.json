@@ -1,0 +1,18 @@
+{
+  "run_id": "342c98df863a44348b861f509c6355a0",
+  "trace_id": "tr-48a23bce48ac3f3d195138a15ea17052",
+  "metrics": {
+    "macro_f1": 0.9510204081632654,
+    "accuracy": 0.9411764705882353,
+    "invalid_answers": 0,
+    "invalid_rejected": 1.0,
+    "extended_macro_f1": 0.8055684195237051,
+    "extended_accuracy": 0.8071428571428572,
+    "extended_invalid_answers": 0,
+    "latency_p50_ms": 148.0,
+    "latency_p95_ms": 161.2,
+    "input_tokens_mean": 238.22929936305732,
+    "output_tokens_mean": 15.235668789808917,
+    "llm_calls": 157
+  }
+}

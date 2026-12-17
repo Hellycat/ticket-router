@@ -1,0 +1,10 @@
+# Намеренно перепутанные описания, показывает работу gate
+name: degraded
+prompt: degraded
+model: qwen3.8:27b-q4_K_M
+compare_only: false
+options:
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 60

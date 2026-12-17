@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "reasons": [],
+  "run_id": "d8222e98662e4d0e89bb1929bfc588f8",
+  "gate": {
+    "min_macro_f1": 0.6,
+    "min_invalid_rejected": 1.0,
+    "max_invalid_answers": 0,
+    "max_drop_vs_released": 0.0
+  },
+  "metrics": {
+    "macro_f1": 0.7605442176870748,
+    "accuracy": 0.8235294117647058,
+    "invalid_answers": 0,
+    "invalid_rejected": 1.0,
+    "extended_macro_f1": 0.7043296160339737,
+    "extended_accuracy": 0.7357142857142858,
+    "extended_invalid_answers": 0,
+    "latency_p50_ms": 458.0,
+    "latency_p95_ms": 495.79999999999995,
+    "input_tokens_mean": 70.26751592356688,
+    "output_tokens_mean": 13.961783439490446,
+    "llm_calls": 157
+  },
+  "repeat_of_released": true,
+  "compared_with": null,
+  "compared_macro_f1": null
+}

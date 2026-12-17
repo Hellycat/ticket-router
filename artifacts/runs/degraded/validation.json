@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "reasons": [
+    "macro-F1 0.143 ниже порога 0.60",
+    "macro-F1 0.143 хуже выпущенной версии (0.951)"
+  ],
+  "run_id": "4d5bf333d1474c559bf940632432982c",
+  "gate": {
+    "min_macro_f1": 0.6,
+    "min_invalid_rejected": 1.0,
+    "max_invalid_answers": 0,
+    "max_drop_vs_released": 0.0
+  },
+  "metrics": {
+    "macro_f1": 0.14285714285714285,
+    "accuracy": 0.11764705882352941,
+    "invalid_answers": 0,
+    "invalid_rejected": 1.0,
+    "extended_macro_f1": 0.19658416558112604,
+    "extended_accuracy": 0.20714285714285716,
+    "extended_invalid_answers": 0,
+    "latency_p50_ms": 518.0,
+    "latency_p95_ms": 542.0,
+    "input_tokens_mean": 181.2675159235669,
+    "output_tokens_mean": 13.789808917197453,
+    "llm_calls": 157
+  },
+  "repeat_of_released": false,
+  "compared_with": "v2",
+  "compared_macro_f1": 0.9510204081632654
+}
