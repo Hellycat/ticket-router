@@ -12,7 +12,7 @@
     "trace_metadata": {
       "mlflow.source.git.commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
       "mlflow.trace.infoFinalized": "true",
-      "mlflow.source.name": "/home/alex/Study/ML_LLM/ticket-router/pipeline/run.py",
+      "mlflow.source.name": "./pipeline/run.py",
       "mlflow.traceOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 72, \"output_tokens\": 15}",
       "mlflow.sourceRun": "d8222e98662e4d0e89bb1929bfc588f8",
       "mlflow.source.type": "LOCAL",
@@ -20,12 +20,11 @@
       "mlflow.trace.sizeBytes": "1951",
       "mlflow.source.git.branch": "step-2-pipeline",
       "mlflow.trace_schema.version": "3",
-      "mlflow.user": "alex",
       "mlflow.trace.sizeStats": "{\"total_size_bytes\": 1951, \"num_spans\": 1, \"max\": 703, \"p25\": 703, \"p50\": 703, \"p75\": 703}",
       "mlflow.source.git.repoURL": "git@github.com:Hellycat/ticket-router.git"
     },
     "tags": {
-      "mlflow.artifactLocation": "/home/alex/Study/ML_LLM/ticket-router/mlruns/1/traces/tr-e1b7eca8eeeaba25d51255ee07990395/artifacts",
+      "mlflow.artifactLocation": "./mlruns/1/traces/tr-e1b7eca8eeeaba25d51255ee07990395/artifacts",
       "mlflow.trace.spansLocation": "TRACKING_STORE",
       "mlflow.traceName": "predict"
     },

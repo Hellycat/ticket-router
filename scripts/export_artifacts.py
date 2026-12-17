@@ -1,4 +1,5 @@
 """Выгружает runs из MLflow в artifacts/: mlflow.db в Git не хранится."""
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -21,4 +22,10 @@ for folder in sorted(p for p in WORK.iterdir() if (p / "validation.json").exists
     (OUT / folder.name).mkdir(exist_ok=True)
     for file in FILES:
         shutil.copy(folder / file, OUT / folder.name / file)
+    # Пути и имя пользователя компьютера в репозитории не нужны.
+    trace_file = OUT / folder.name / "trace.json"
+    trace = json.loads(trace_file.read_text(encoding="utf-8").replace(str(ROOT), "."))
+    trace["info"].get("trace_metadata", {}).pop("mlflow.user", None)
+    trace["info"].get("trace_metadata", {}).pop("mlflow.trace.user", None)
+    trace_file.write_text(json.dumps(trace, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"artifacts/runs/{folder.name}")

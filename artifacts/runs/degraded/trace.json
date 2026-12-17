@@ -17,16 +17,15 @@
       "mlflow.sourceRun": "4d5bf333d1474c559bf940632432982c",
       "mlflow.trace_schema.version": "3",
       "mlflow.source.git.commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
-      "mlflow.user": "alex",
       "mlflow.trace.infoFinalized": "true",
       "mlflow.trace.sizeStats": "{\"total_size_bytes\": 1954, \"num_spans\": 1, \"max\": 704, \"p25\": 704, \"p50\": 704, \"p75\": 704}",
-      "mlflow.source.name": "/home/alex/Study/ML_LLM/ticket-router/pipeline/run.py",
+      "mlflow.source.name": "./pipeline/run.py",
       "mlflow.source.type": "LOCAL",
       "mlflow.trace.sizeBytes": "1954"
     },
     "tags": {
       "mlflow.trace.spansLocation": "TRACKING_STORE",
-      "mlflow.artifactLocation": "/home/alex/Study/ML_LLM/ticket-router/mlruns/1/traces/tr-021a78c05257ca81eabab16f672c5dc0/artifacts",
+      "mlflow.artifactLocation": "./mlruns/1/traces/tr-021a78c05257ca81eabab16f672c5dc0/artifacts",
       "mlflow.traceName": "predict"
     },
     "request_preview": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",

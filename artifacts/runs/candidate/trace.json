@@ -10,7 +10,7 @@
     "request_time": "2026-12-17T15:30:43.086Z",
     "state": "OK",
     "trace_metadata": {
-      "mlflow.source.name": "/home/alex/Study/ML_LLM/ticket-router/pipeline/run.py",
+      "mlflow.source.name": "./pipeline/run.py",
       "mlflow.source.git.commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
       "mlflow.trace_schema.version": "3",
       "mlflow.traceOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 229, \"output_tokens\": 15}",
@@ -21,12 +21,11 @@
       "mlflow.traceInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
       "mlflow.trace.sizeBytes": "1954",
       "mlflow.sourceRun": "d35ffaaea85843db946bbce3926d64a7",
-      "mlflow.user": "alex",
       "mlflow.source.git.repoURL": "git@github.com:Hellycat/ticket-router.git"
     },
     "tags": {
       "mlflow.trace.spansLocation": "TRACKING_STORE",
-      "mlflow.artifactLocation": "/home/alex/Study/ML_LLM/ticket-router/mlruns/1/traces/tr-18681b0bba0dd93e1ee570e562006ee3/artifacts",
+      "mlflow.artifactLocation": "./mlruns/1/traces/tr-18681b0bba0dd93e1ee570e562006ee3/artifacts",
       "mlflow.traceName": "predict"
     },
     "request_preview": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",

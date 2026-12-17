@@ -17,8 +17,7 @@
       "mlflow.trace.sizeBytes": "1954",
       "mlflow.traceOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"reverted_card_payment\\\"\\n}\", \"input_tokens\": 240, \"output_tokens\": 17}",
       "mlflow.trace_schema.version": "3",
-      "mlflow.source.name": "/home/alex/Study/ML_LLM/ticket-router/pipeline/run.py",
-      "mlflow.user": "alex",
+      "mlflow.source.name": "./pipeline/run.py",
       "mlflow.traceInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
       "mlflow.source.git.repoURL": "git@github.com:Hellycat/ticket-router.git",
       "mlflow.sourceRun": "342c98df863a44348b861f509c6355a0",
@@ -26,7 +25,7 @@
     },
     "tags": {
       "mlflow.trace.spansLocation": "TRACKING_STORE",
-      "mlflow.artifactLocation": "/home/alex/Study/ML_LLM/ticket-router/mlruns/1/traces/tr-48a23bce48ac3f3d195138a15ea17052/artifacts",
+      "mlflow.artifactLocation": "./mlruns/1/traces/tr-48a23bce48ac3f3d195138a15ea17052/artifacts",
       "mlflow.traceName": "predict"
     },
     "request_preview": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
