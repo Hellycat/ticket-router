@@ -66,6 +66,8 @@ python3.12 -m venv .venv
 cp .env.example .env
 ```
 
+Если `venv` сообщает, что нет `ensurepip`, выполните `sudo apt install python3.12-venv`. Без прав администратора: `uv venv --seed --python 3.12 .venv`, остальные команды те же. Для `.venv-airflow` так же.
+
 Модель:
 ```bash
 ollama pull qwen3.8:27b-q4_K_M   # digest начинается с 25b843619e94
