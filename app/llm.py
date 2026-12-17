@@ -15,8 +15,10 @@ SCHEMA = {
 
 
 class OllamaClient:
-    def __init__(self, model: str, base_url: str | None = None, timeout: float | None = None):
+    def __init__(self, model: str, options: dict | None = None,
+                 base_url: str | None = None, timeout: float | None = None):
         self.model = model
+        self.options = options or OPTIONS
         self._http = httpx.Client(
             base_url=base_url or os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434"),
             timeout=timeout or float(os.getenv("OLLAMA_TIMEOUT_SECONDS", "30")))
@@ -32,7 +34,7 @@ class OllamaClient:
                 "ollama_version": self._http.get("/api/version").raise_for_status().json()["version"]}
 
     def chat(self, prompt: str, text: str) -> dict:
-        body = {"model": self.model, "stream": False, "format": SCHEMA, "options": OPTIONS,
+        body = {"model": self.model, "stream": False, "format": SCHEMA, "options": self.options,
                 "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": text}]}
         if not self.model.startswith("mistral"):  # у этой модели нет режима рассуждений
             body["think"] = False

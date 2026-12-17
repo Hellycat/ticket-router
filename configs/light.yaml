@@ -1,0 +1,10 @@
+# Промпт candidate на маленькой модели, только для сравнения
+name: light
+prompt: candidate
+model: granite4.2:8b
+compare_only: true
+options:
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 60

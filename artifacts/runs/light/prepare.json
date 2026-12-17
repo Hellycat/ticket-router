@@ -1,0 +1,31 @@
+{
+  "config": {
+    "name": "light",
+    "prompt": "candidate",
+    "model": "granite4.2:8b",
+    "compare_only": true,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 60
+    }
+  },
+  "run_key": "540c4f0a0977679e",
+  "git_commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
+  "eval_version": "1.0.0",
+  "quantization": "Q4_K_M",
+  "ollama_version": "0.40.15",
+  "prompt_sha256": "c01d11db57a321f8d9533d5e3fc89d0f1ef086003c924817d2499797c7cb0f81",
+  "model": "granite4.2:8b",
+  "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 60
+  },
+  "eval_sha256": "c8333aaa7714f502d4780bcb7f99fd17e02b0366d4dd760308dd384119a637ac",
+  "extended_sha256": "5886a4534b1af2adc9f29fc9afe0b38b1632510a22a159e863867b4970e08f81",
+  "code_sha256": "97ffefabd89a662578c70724b55bd957f0a395dd7ac4f2addfb2cd95ed48706d"
+}
