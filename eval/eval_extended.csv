@@ -1,0 +1,141 @@
+id,text,expected
+test-8,still waiting on that card,card_arrival
+test-1,"I still have not received my new card, I ordered over a week ago.",card_arrival
+test-18,Where is my new card? I have been waiting a week!,card_arrival
+test-16,I've been waiting longer than expected for my card.,card_arrival
+test-15,"I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",card_arrival
+test-9,Is it normal to have to wait over a week for my new card?,card_arrival
+test-7,i have not received my card,card_arrival
+test-23,I ordered my card 2 weeks ago and it still isn't here? What do I do?,card_arrival
+test-25,What is the tracking number for my card that was mailed?,card_arrival
+test-30,My card hasn't arrived yet.,card_arrival
+test-37,Is there tracking info available?,card_arrival
+test-2,I ordered a card but it has not arrived. Help please!,card_arrival
+test-19,My card still hasn't arrived after 2 weeks. Is it lost?,card_arrival
+test-14,I am still waiting for my card after 1 week.  Is this ok?,card_arrival
+test-38,What is the tracking number for the card you sent?,card_arrival
+test-0,How do I locate my card?,card_arrival
+test-28,"I ordered a card a week ago, and it's still not here. What do I do?",card_arrival
+test-33,I'm still waiting on my card to be delivered.,card_arrival
+test-39,Where is the tracking number for the card you sent me?,card_arrival
+test-17,Why hasn't my card been delivered?,card_arrival
+test-281,my card was not in the mail again can you advise?,card_delivery_estimate
+test-317,can I choose a date for delivery?,card_delivery_estimate
+test-293,What is the difference between standard and express delivery?,card_delivery_estimate
+test-316,When will my card arrive?,card_delivery_estimate
+test-308,Can I get my card expedited?,card_delivery_estimate
+test-295,May I choose when it's delivered?,card_delivery_estimate
+test-310,I need my card to come as soon as possible.,card_delivery_estimate
+test-299,How long will it take for the card to arrive?,card_delivery_estimate
+test-288,When can I expect my card to be delivered to the US?,card_delivery_estimate
+test-307,How long does shipping take to get to a US destination?,card_delivery_estimate
+test-309,How long until my card is delivered?,card_delivery_estimate
+test-280,I need my card now!,card_delivery_estimate
+test-306,When are cards delivered?,card_delivery_estimate
+test-285,Can you get me my card fast?,card_delivery_estimate
+test-304,When will the card arrive?,card_delivery_estimate
+test-294,Can it be delivered by a specific date?,card_delivery_estimate
+test-291,How long will it take to arrive?,card_delivery_estimate
+test-311,When can I expect to receive my new card?,card_delivery_estimate
+test-284,I'm just wondering when my card will get here.,card_delivery_estimate
+test-286,How long will it take to deliver something to US?,card_delivery_estimate
+test-382,I broke my card,card_not_working
+test-366,Why is my card not working?,card_not_working
+test-365,My card won't work.,card_not_working
+test-386,My card stopped working when I use it,card_not_working
+test-398,How do I find out why my card won't work?,card_not_working
+test-384,"My card is broke, what do I do?",card_not_working
+test-389,I cannot use my card.,card_not_working
+test-371,Can someone assist me by explaining why my card is not working?,card_not_working
+test-380,My actual card isn't working.,card_not_working
+test-368,How do I unblock my card using the app?,card_not_working
+test-387,I can't use my card.,card_not_working
+test-361,I can't get my card to work.,card_not_working
+test-385,"I tried using my card today and it's not working, can you help me?",card_not_working
+test-375,Why isn't my card working?,card_not_working
+test-378,My card doesn't work.,card_not_working
+test-363,How do I know why my card isn't working?,card_not_working
+test-372,Help me.  My card doesn't work.,card_not_working
+test-362,My card appears to be broken how can I fix it?,card_not_working
+test-393,I have tried to use my card several times and it does not work.,card_not_working
+test-369,My card does not work,card_not_working
+test-1824,I have no idea why my card payment did not work.,declined_card_payment
+test-1812,"My latest payment was declined, I was told everything was back to working order. What happened?",declined_card_payment
+test-1804,"My payment has been declined, I thought this issue was fixed!",declined_card_payment
+test-1802,Why was my card payment declined?,declined_card_payment
+test-1814,Why doesn't the card payment work,declined_card_payment
+test-1818,Something is wrong with my payment account since it has been declined,declined_card_payment
+test-1836,Card payment declined?,declined_card_payment
+test-1828,"Hello, I am facing the issue with my new card as payments are declining again and again. Please help me in this issue.",declined_card_payment
+test-1807,My card declined,declined_card_payment
+test-1830,Why was my Payment declined,declined_card_payment
+test-1803,I was trying to purchase something at the store today and my card has been declined.  Why has this happened?,declined_card_payment
+test-1838,How do you fix  my card payment?,declined_card_payment
+test-1808,Can you look at my account ans see why my card was declined,declined_card_payment
+test-1834,My card payment did not complete.,declined_card_payment
+test-1820,I don't know why my payment didn't work.,declined_card_payment
+test-1811,My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?,declined_card_payment
+test-1805,My card was declined in a shop,declined_card_payment
+test-1821,My card payment did not work.,declined_card_payment
+test-1819,Why are you declining my payment? Everything was fine.,declined_card_payment
+test-1806,Why did it decline my payment?,declined_card_payment
+test-1618,Why is there a pending transaction on my card?,pending_card_payment
+test-1605,Why has my payment not gone through?,pending_card_payment
+test-1611,I am seeing pending from the card payment I made.,pending_card_payment
+test-1636,What does a pending transaction mean?,pending_card_payment
+test-1616,What is a pending payment?,pending_card_payment
+test-1637,I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.,pending_card_payment
+test-1631,"My card is still pending, I've been waiting a while.",pending_card_payment
+test-1613,I bought some stuff this morning but the payment shows as pending,pending_card_payment
+test-1609,When will my card payment be done pending?,pending_card_payment
+test-1621,I made a purchase and it says it's pending. What does that mean?,pending_card_payment
+test-1623,what does pending mean?,pending_card_payment
+test-1639,I have a pending payment from stuff I bought this morning.,pending_card_payment
+test-1608,What does it mean by pending payment?,pending_card_payment
+test-1622,How long do card transactions take to clear?,pending_card_payment
+test-1634,How long does it take to authorise a payment?,pending_card_payment
+test-1601,Why is my payment pending?,pending_card_payment
+test-1627,"I have waited 15 days, but my payment still hasn't cleared.",pending_card_payment
+test-1629,Explain what the pending payment means?,pending_card_payment
+test-1624,How long will this card payment stay pending?,pending_card_payment
+test-1632,How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.,pending_card_payment
+test-2097,Why was my payment reversed?,reverted_card_payment
+test-2084,Why was my payment cancelled?,reverted_card_payment
+test-2093,Can you tell my why my card payment has been reverted.,reverted_card_payment
+test-2100,I was contacted by a seller with a message that they never received my money. I am 100% sure it was taken from my account so I definitely need this sorted out soon.,reverted_card_payment
+test-2117,Someone stopped my payment,reverted_card_payment
+test-2113,I did a payment but the app reverted it,reverted_card_payment
+test-2092,My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is?,reverted_card_payment
+test-2110,"Hi, I would like to file a claim for an inquiry. I am a frequent customer of the company in question and have never had any issue with my purchases, payments, or otherwise. However, the price deducted for an item I purchased a couple of weeks ago has been returned to my checking account. Was there an issue with my payment? The item has already been delivered to me.",reverted_card_payment
+test-2115,There was a canceled payment for my card.,reverted_card_payment
+test-2094,why did the app refuse to make an approved payment,reverted_card_payment
+test-2118,"If my card payment is cancelled, what should I do?",reverted_card_payment
+test-2088,Please explain to me the circumstances in which my card payment would be reverted?,reverted_card_payment
+test-2108,"I'm not sure why my card payment was cancelled, can you find out why?",reverted_card_payment
+test-2087,"Hello, My money went through for my purchase but now I got contacted from the seller noting that they didn't receive it. Then the money was returned to my account and I'm not sure why this occurred. So if you can resolve this issue please.",reverted_card_payment
+test-2119,Why has payment been returned?,reverted_card_payment
+test-2102,"I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",reverted_card_payment
+test-2105,"There must be an issue, why has my card been cancelled?",reverted_card_payment
+test-2098,I have a payment listed as cancelled.,reverted_card_payment
+test-2114,What happens if a merchant doesn't accept a payment?,reverted_card_payment
+test-2112,Why does the app revert a payment?,reverted_card_payment
+test-1647,"I'm not sure where my phone is, I think someone stole it or it's lost.",other
+test-1021,Can you tell me why my top up was reverted?,other
+test-687,I would like to revert a transaction I did this morning,other
+test-2334,What are the steps I follow to transfer money into my account?,other
+test-2268,Can i deposit my salary to this account?,other
+test-492,I am only 17. Can I make an account?,other
+test-232,"I tried to take money from my card, but it didn't work. Later I saw that the transaction is still in progress. What's goign on?",other
+test-570,For some reason my contactless has stopped working. I don't know what the problem is. What can I do?,other
+test-747,What's the top up limit?,other
+test-2817,"If I use a European bank card for top up, Do I get charged?",other
+test-776,Why did I only get $20 when I tried to get $100,other
+test-3035,Is there any way to verify who I am?,other
+test-1934,My ATM got stuck and I'm not sure what to do.,other
+test-2689,I just completed a bank transfer and the balance didn't update,other
+test-340,What's the limit on automatic top-up?,other
+test-1741,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",other
+test-1728,My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.,other
+test-2687,When will my transfer be available in my account.,other
+test-2164,I had a transfer blocked,other
+test-2414,"Would I be able to get another card for my account, so I could give one to my daughter?",other

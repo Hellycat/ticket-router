@@ -1,0 +1,11 @@
+# Порог выбран на data/dev_threshold.csv (train) до первого запуска на eval.
+# Правило и расчёт: scripts/choose_threshold.py, artifacts/threshold/summary.json.
+# На 140 примерах macro-F1: baseline 0.72, candidate 0.87, degraded 0.23, случайный выбор около 0.14.
+# 0.60 достаточно для подсказки: оператор исправляет примерно 2 темы из 5, при худшем качестве она мешает.
+min_macro_f1: 0.60
+# Все невалидные случаи отклоняются без вызова LLM.
+min_invalid_rejected: 1.0
+# Ответов в неверном формате быть не должно.
+max_invalid_answers: 0
+# Новая версия не хуже выпущенной на том же eval.
+max_drop_vs_released: 0.0

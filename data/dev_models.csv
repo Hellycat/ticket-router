@@ -1,0 +1,71 @@
+id,text,expected
+train-28,When will I get my new card?,card_arrival
+train-6,Do you have info about the card on delivery?,card_arrival
+train-70,"My card has not been delivered yet and its been a week since I ordered it, please help",card_arrival
+train-62,My card hasn't arrived.,card_arrival
+train-57,I don't have my card after 1 week. What are my next steps?,card_arrival
+train-35,Can I get an update on my replacement card?,card_arrival
+train-26,How do I track the card you sent me?,card_arrival
+train-139,Can you tell me if I can track the card you sent me?,card_arrival
+train-22,Have you sent out my card yet?,card_arrival
+train-151,My card appears to have never arrived?,card_arrival
+train-1060,Is there a specific date i can have it delivered?,card_delivery_estimate
+train-1010,Can I get my card fast tracked?,card_delivery_estimate
+train-1009,Help! When will the card arrive at my home?,card_delivery_estimate
+train-1017,"i am express delivering my card to the us, how long will that take",card_delivery_estimate
+train-1033,When shipped to the US how long is delivery time?,card_delivery_estimate
+train-1035,I'd like to have it delivered on Saturday.  Is that possible?,card_delivery_estimate
+train-1070,How long is the delivery to the US?,card_delivery_estimate
+train-1083,What is the delivery time for US?,card_delivery_estimate
+train-1077,I ordered my card a couple weeks ago and haven't received it yet. When can I expect it?,card_delivery_estimate
+train-1031,Can I choose the day it's delivered?,card_delivery_estimate
+train-1336,I seem to be unable to make any transactions.,card_not_working
+train-1328,When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?,card_not_working
+train-1334,I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?,card_not_working
+train-1314,Can you tell me why I can't make any transactions?,card_not_working
+train-1298,My card doesn't seem to work anymore,card_not_working
+train-1273,My card is not working when I try to use it.,card_not_working
+train-1302,Why is my card not working anymore?,card_not_working
+train-1320,The card is non-functional.,card_not_working
+train-1280,How do I fix my card if it is broken?,card_not_working
+train-1348,What's going on? My card wont accept any transactions.,card_not_working
+train-5837,My card is not working at stores.,declined_card_payment
+train-5876,"When I use my card, it says decline?",declined_card_payment
+train-5944,"I made a card payment, but it has been declined?",declined_card_payment
+train-5923,Why am I being declined?,declined_card_payment
+train-5907,A shop I go to didn't let me pay.,declined_card_payment
+train-5875,Please explain why my payment was declined? I thought everything was good.,declined_card_payment
+train-5891,My card payment didn't go through.,declined_card_payment
+train-5922,Why do you keep declining my payment? I tried several times already with this card and it is just not working.,declined_card_payment
+train-5862,I use this card all the time so why did it get declined at the store today?,declined_card_payment
+train-5859,Why was my card declined in a shop?,declined_card_payment
+train-5189,There is a single payment on my card which shows as pending.,pending_card_payment
+train-5116,Is there a reason my payments are pending?,pending_card_payment
+train-5183,My card payment has been on pending forever. What is the problem? It should have gone through at some time by now.,pending_card_payment
+train-5180,What does it mean if it says that my payment is pending?,pending_card_payment
+train-5246,How long does it take for a purchase to go from pending to authorised?,pending_card_payment
+train-5159,I need to know when a payment will actually go through. I completed a payment using my card but it is just showing as pending at this point and it has been a while ago.,pending_card_payment
+train-5103,Why is the payment showing as pending from things I bought this morning?,pending_card_payment
+train-5209,I bought some things in the morning but the payment shows as pending,pending_card_payment
+train-5229,Why hasn't my payment gone through yet?,pending_card_payment
+train-5123,Why is my card payment still pending?,pending_card_payment
+train-6818,Why did my payment go back to my account when I bought something?,reverted_card_payment
+train-6742,I made a payment with my card that was cancelled?,reverted_card_payment
+train-6863,"Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?",reverted_card_payment
+train-6797,Why was a payment cancelled on my account?,reverted_card_payment
+train-6882,Is it possible that my card payment was reverted?,reverted_card_payment
+train-6880,My payment did not go through because the app reverted it,reverted_card_payment
+train-6814,What is the reason for my card payment to be reverted?,reverted_card_payment
+train-6869,"I think a card payment I made was cancelled, can you check?",reverted_card_payment
+train-6771,HELP. My account has been deducted already and the Seller says they haven't received the money yet? When can they expect it?,reverted_card_payment
+train-6739,My payment has been cancelled,reverted_card_payment
+train-903,I wondered if multiple currencies is okay?,other
+train-4110,Please give me both a visa and a mastercard.,other
+train-5277,Please help!  I was mugged and everything stolen.  What do I do to stop them from accessing my account?,other
+train-1684,How can I unblock my PIN?,other
+train-4191,Do you accept Visa or Mastercard?,other
+train-2031,Can you tell me what is wrong ? I top-up with you all the time but this time it just shows my top-up as pending. What is happening?,other
+train-7077,Why can't I use this beneficiary?,other
+train-4931,How come I can't get money at the ATM,other
+train-8278,I think that the exchange rate for the withdrawal of my cash is not right.,other
+train-6666,How long will it take the money to appear in my account?,other
