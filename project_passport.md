@@ -16,6 +16,7 @@
 | Репозиторий | https://github.com/Hellycat/ticket-router |
 | Сдаваемое состояние | Git tag `project-1.0` |
 | Commit, на котором оценены v1 и v2 | `848b9ed328ca237b909a43c0553b0f8e7b349f39` |
+| История разработки | Git tag `full-history`: в `main` один итоговый commit, все commits из MLflow и `release/` доступны по этому тегу |
 | Окружение | Python 3.12.3, MLflow 3.18.1, httpx 0.29.0, scikit-learn 1.10.0, FastAPI 0.168.2, Airflow 3.4.1, Ollama 0.40.15; всё закреплено в `requirements*.txt` |
 | Данные | `PolyAI/banking77`, ревизия `1846984189f2bc0ac51c6fc3a600fa9e1714e0c6`, `scripts/prepare_data.py`, seed 42 |
 | Eval | 1.0.0, 20 случаев, sha256 `c8333aaa7714…` |
