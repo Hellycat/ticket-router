@@ -1,0 +1,38 @@
+{
+  "version": "v1",
+  "config_name": "baseline",
+  "run_id": "662f55bc996e4cb19c304b73f753b21a",
+  "trace_id": "tr-1ab70c4a68218a903eecce1c0664c271",
+  "metrics": {
+    "macro_f1": 0.7605442176870748,
+    "accuracy": 0.8235294117647058,
+    "invalid_answers": 0,
+    "invalid_rejected": 1.0,
+    "extended_macro_f1": 0.7043296160339737,
+    "extended_accuracy": 0.7357142857142858,
+    "extended_invalid_answers": 0,
+    "latency_p50_ms": 457.0,
+    "latency_p95_ms": 492.2,
+    "input_tokens_mean": 70.26751592356688,
+    "output_tokens_mean": 13.961783439490446,
+    "llm_calls": 157
+  },
+  "run_key": "fb7a0778edf5f718",
+  "git_commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
+  "eval_version": "1.0.0",
+  "quantization": "Q4_K_M",
+  "ollama_version": "0.40.15",
+  "prompt_sha256": "7764de1cf2f338e68c936a61b0d04ba90d3ed348772bbe05f61f31a4d0c6e1d8",
+  "model": "qwen3.8:27b-q4_K_M",
+  "model_digest": "25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 60
+  },
+  "eval_sha256": "c8333aaa7714f502d4780bcb7f99fd17e02b0366d4dd760308dd384119a637ac",
+  "extended_sha256": "5886a4534b1af2adc9f29fc9afe0b38b1632510a22a159e863867b4970e08f81",
+  "code_sha256": "97ffefabd89a662578c70724b55bd957f0a395dd7ac4f2addfb2cd95ed48706d",
+  "created_at": "2026-12-17T15:30:31+00:00"
+}
