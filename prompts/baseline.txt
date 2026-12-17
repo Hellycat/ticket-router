@@ -1,0 +1,1 @@
+Classify the bank customer's message into one category: card_arrival, card_delivery_estimate, card_not_working, declined_card_payment, pending_card_payment, reverted_card_payment, other. Reply with JSON.
