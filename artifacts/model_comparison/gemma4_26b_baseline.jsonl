@@ -1,0 +1,70 @@
+{"id": "train-28", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 147, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 78, "output_tokens": 16}
+{"id": "train-6", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 143, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 80, "output_tokens": 11}
+{"id": "train-70", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 148, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 89, "output_tokens": 16}
+{"id": "train-62", "expected": "card_arrival", "predicted": "card_arrival", "latency_ms": 142, "raw": "{\n  \"category\": \"card_arrival\"\n}", "input_tokens": 77, "output_tokens": 14}
+{"id": "train-57", "expected": "card_arrival", "predicted": "card_arrival", "latency_ms": 133, "raw": "{\"category\": \"card_arrival\"}", "input_tokens": 88, "output_tokens": 9}
+{"id": "train-35", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 140, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 80, "output_tokens": 11}
+{"id": "train-26", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 142, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 80, "output_tokens": 11}
+{"id": "train-139", "expected": "card_arrival", "predicted": "card_delivery_estimate", "latency_ms": 142, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 84, "output_tokens": 11}
+{"id": "train-22", "expected": "card_arrival", "predicted": "card_arrival", "latency_ms": 128, "raw": "{\"category\": \"card_arrival\"}", "input_tokens": 78, "output_tokens": 9}
+{"id": "train-151", "expected": "card_arrival", "predicted": "card_arrival", "latency_ms": 142, "raw": "{\n  \"category\": \"card_arrival\"\n}", "input_tokens": 78, "output_tokens": 14}
+{"id": "train-1060", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 140, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 81, "output_tokens": 11}
+{"id": "train-1010", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 143, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 78, "output_tokens": 11}
+{"id": "train-1009", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 143, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 81, "output_tokens": 16}
+{"id": "train-1017", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 149, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 85, "output_tokens": 16}
+{"id": "train-1033", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 143, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 81, "output_tokens": 16}
+{"id": "train-1035", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 148, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 86, "output_tokens": 11}
+{"id": "train-1070", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 143, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 79, "output_tokens": 16}
+{"id": "train-1083", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 140, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 78, "output_tokens": 16}
+{"id": "train-1077", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 150, "raw": "{\n  \"category\": \"card_delivery_estimate\"\n}", "input_tokens": 92, "output_tokens": 16}
+{"id": "train-1031", "expected": "card_delivery_estimate", "predicted": "card_delivery_estimate", "latency_ms": 140, "raw": "{\"category\": \"card_delivery_estimate\"}", "input_tokens": 80, "output_tokens": 11}
+{"id": "train-1336", "expected": "card_not_working", "predicted": "declined_card_payment", "latency_ms": 144, "raw": "{\"category\": \"declined_card_payment\"}", "input_tokens": 80, "output_tokens": 12}
+{"id": "train-1328", "expected": "card_not_working", "predicted": "declined_card_payment", "latency_ms": 151, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 98, "output_tokens": 17}
+{"id": "train-1334", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 151, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 97, "output_tokens": 16}
+{"id": "train-1314", "expected": "card_not_working", "predicted": "declined_card_payment", "latency_ms": 140, "raw": "{\"category\": \"declined_card_payment\"}", "input_tokens": 83, "output_tokens": 12}
+{"id": "train-1298", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 144, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 79, "output_tokens": 16}
+{"id": "train-1273", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 142, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 82, "output_tokens": 16}
+{"id": "train-1302", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 141, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 78, "output_tokens": 16}
+{"id": "train-1320", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 154, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 77, "output_tokens": 16}
+{"id": "train-1280", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 143, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 81, "output_tokens": 16}
+{"id": "train-1348", "expected": "card_not_working", "predicted": "card_not_working", "latency_ms": 149, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 83, "output_tokens": 16}
+{"id": "train-5837", "expected": "declined_card_payment", "predicted": "card_not_working", "latency_ms": 141, "raw": "{\n  \"category\": \"card_not_working\"\n}", "input_tokens": 78, "output_tokens": 16}
+{"id": "train-5876", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 143, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 80, "output_tokens": 17}
+{"id": "train-5944", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 143, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 82, "output_tokens": 17}
+{"id": "train-5923", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 141, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 76, "output_tokens": 17}
+{"id": "train-5907", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 143, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 82, "output_tokens": 17}
+{"id": "train-5875", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 145, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 84, "output_tokens": 17}
+{"id": "train-5891", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 145, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 79, "output_tokens": 17}
+{"id": "train-5922", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 152, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 93, "output_tokens": 17}
+{"id": "train-5862", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 151, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 88, "output_tokens": 17}
+{"id": "train-5859", "expected": "declined_card_payment", "predicted": "declined_card_payment", "latency_ms": 143, "raw": "{\n  \"category\": \"declined_card_payment\"\n}", "input_tokens": 79, "output_tokens": 17}
+{"id": "train-5189", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 145, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 83, "output_tokens": 16}
+{"id": "train-5116", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 144, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 79, "output_tokens": 16}
+{"id": "train-5183", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 150, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 95, "output_tokens": 16}
+{"id": "train-5180", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 144, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 83, "output_tokens": 16}
+{"id": "train-5246", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 134, "raw": "{\"category\": \"pending_card_payment\"}", "input_tokens": 85, "output_tokens": 11}
+{"id": "train-5159", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 156, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 107, "output_tokens": 16}
+{"id": "train-5103", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 149, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 84, "output_tokens": 16}
+{"id": "train-5209", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 144, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 83, "output_tokens": 16}
+{"id": "train-5229", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 126, "raw": "{\"category\": \"pending_card_payment\"}", "input_tokens": 80, "output_tokens": 11}
+{"id": "train-5123", "expected": "pending_card_payment", "predicted": "pending_card_payment", "latency_ms": 141, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 78, "output_tokens": 16}
+{"id": "train-6818", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 144, "raw": "{\n  \"category\": \"reverted_card_payment\"\n}", "input_tokens": 84, "output_tokens": 17}
+{"id": "train-6742", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 142, "raw": "{\"category\": \"reverted_card_payment\"}", "input_tokens": 81, "output_tokens": 12}
+{"id": "train-6863", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 158, "raw": "{\n  \"category\": \"reverted_card_payment\"\n}", "input_tokens": 113, "output_tokens": 17}
+{"id": "train-6797", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 152, "raw": "{\"category\": \"reverted_card_payment\"}", "input_tokens": 79, "output_tokens": 12}
+{"id": "train-6882", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 145, "raw": "{\n  \"category\": \"reverted_card_payment\"\n}", "input_tokens": 80, "output_tokens": 17}
+{"id": "train-6880", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 143, "raw": "{\"category\": \"reverted_card_payment\"}", "input_tokens": 81, "output_tokens": 12}
+{"id": "train-6814", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 141, "raw": "{\n  \"category\": \"reverted_card_payment\"\n}", "input_tokens": 82, "output_tokens": 17}
+{"id": "train-6869", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 144, "raw": "{\n  \"category\": \"reverted_card_payment\"\n}", "input_tokens": 84, "output_tokens": 17}
+{"id": "train-6771", "expected": "reverted_card_payment", "predicted": "pending_card_payment", "latency_ms": 152, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 97, "output_tokens": 16}
+{"id": "train-6739", "expected": "reverted_card_payment", "predicted": "reverted_card_payment", "latency_ms": 140, "raw": "{\"category\": \"reverted_card_payment\"}", "input_tokens": 75, "output_tokens": 12}
+{"id": "train-903", "expected": "other", "predicted": "other", "latency_ms": 111, "raw": "{\"category\": \"other\"}", "input_tokens": 78, "output_tokens": 7}
+{"id": "train-4110", "expected": "other", "predicted": "other", "latency_ms": 112, "raw": "{\"category\": \"other\"}", "input_tokens": 81, "output_tokens": 7}
+{"id": "train-5277", "expected": "other", "predicted": "other", "latency_ms": 118, "raw": "{\"category\": \"other\"}", "input_tokens": 95, "output_tokens": 7}
+{"id": "train-1684", "expected": "other", "predicted": "other", "latency_ms": 110, "raw": "{\"category\": \"other\"}", "input_tokens": 78, "output_tokens": 7}
+{"id": "train-4191", "expected": "other", "predicted": "other", "latency_ms": 110, "raw": "{\"category\": \"other\"}", "input_tokens": 77, "output_tokens": 7}
+{"id": "train-2031", "expected": "other", "predicted": "pending_card_payment", "latency_ms": 156, "raw": "{\n  \"category\": \"pending_card_payment\"\n}", "input_tokens": 104, "output_tokens": 16}
+{"id": "train-7077", "expected": "other", "predicted": "other", "latency_ms": 126, "raw": "{\"category\": \"other\"}", "input_tokens": 79, "output_tokens": 7}
+{"id": "train-4931", "expected": "other", "predicted": "card_not_working", "latency_ms": 141, "raw": "{\"category\": \"card_not_working\"}", "input_tokens": 81, "output_tokens": 11}
+{"id": "train-8278", "expected": "other", "predicted": "other", "latency_ms": 116, "raw": "{\"category\": \"other\"}", "input_tokens": 86, "output_tokens": 7}
+{"id": "train-6666", "expected": "other", "predicted": "other", "latency_ms": 113, "raw": "{\"category\": \"other\"}", "input_tokens": 83, "output_tokens": 7}
