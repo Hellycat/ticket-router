@@ -9,3 +9,4 @@ mlartifacts/
 work/
 logs/
 .airflow/
+data/raw/
