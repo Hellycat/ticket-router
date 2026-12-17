@@ -1,0 +1,12 @@
+.venv/
+.venv-airflow/
+.env
+__pycache__/
+.pytest_cache/
+mlflow.db*
+mlruns/
+mlartifacts/
+work/
+logs/
+.airflow/
+data/raw/

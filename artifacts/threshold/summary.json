@@ -1,0 +1,78 @@
+{
+  "threshold": 0.6,
+  "baseline_lower_bound": 0.54,
+  "results": {
+    "baseline": {
+      "model": "qwen3.8:27b-q4_K_M",
+      "digest": "25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.40.15",
+      "prompt": "baseline",
+      "prompt_sha256": "7764de1cf2f338e68c936a61b0d04ba90d3ed348772bbe05f61f31a4d0c6e1d8",
+      "dataset": "data/dev_threshold.csv",
+      "dataset_sha256": "6d4f175ed4e1b00653d626f0413b561df1dd3ec94759280ddef5282d4f7da37f",
+      "cases": 140,
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 60
+      },
+      "macro_f1": 0.7205,
+      "accuracy": 0.75,
+      "invalid_answers": 0,
+      "latency_p50_ms": 467,
+      "latency_p95_ms": 572,
+      "input_tokens_mean": 71,
+      "raw_answers": "baseline.jsonl"
+    },
+    "candidate": {
+      "model": "qwen3.8:27b-q4_K_M",
+      "digest": "25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.40.15",
+      "prompt": "candidate",
+      "prompt_sha256": "c01d11db57a321f8d9533d5e3fc89d0f1ef086003c924817d2499797c7cb0f81",
+      "dataset": "data/dev_threshold.csv",
+      "dataset_sha256": "6d4f175ed4e1b00653d626f0413b561df1dd3ec94759280ddef5282d4f7da37f",
+      "cases": 140,
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 60
+      },
+      "macro_f1": 0.8702,
+      "accuracy": 0.8714,
+      "invalid_answers": 0,
+      "latency_p50_ms": 555,
+      "latency_p95_ms": 609,
+      "input_tokens_mean": 228,
+      "raw_answers": "candidate.jsonl"
+    },
+    "degraded": {
+      "model": "qwen3.8:27b-q4_K_M",
+      "digest": "25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.40.15",
+      "prompt": "degraded",
+      "prompt_sha256": "507e481d15bdd0864a1504d8ec7e7b7cc686a3ee297ef827891293bcc62bf137",
+      "dataset": "data/dev_threshold.csv",
+      "dataset_sha256": "6d4f175ed4e1b00653d626f0413b561df1dd3ec94759280ddef5282d4f7da37f",
+      "cases": 140,
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 60
+      },
+      "macro_f1": 0.2283,
+      "accuracy": 0.2286,
+      "invalid_answers": 0,
+      "latency_p50_ms": 543,
+      "latency_p95_ms": 569,
+      "input_tokens_mean": 182,
+      "raw_answers": "degraded.jsonl"
+    }
+  }
+}

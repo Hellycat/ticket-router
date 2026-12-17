@@ -1,0 +1,61 @@
+{
+  "info": {
+    "trace_id": "tr-021a78c05257ca81eabab16f672c5dc0",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-17T15:32:10.166Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.traceOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"declined_card_payment\\\"\\n}\", \"input_tokens\": 183, \"output_tokens\": 15}",
+      "mlflow.source.git.branch": "step-2-pipeline",
+      "mlflow.source.git.repoURL": "git@github.com:Hellycat/ticket-router.git",
+      "mlflow.traceInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+      "mlflow.sourceRun": "4d5bf333d1474c559bf940632432982c",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.source.git.commit": "848b9ed328ca237b909a43c0553b0f8e7b349f39",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 1954, \"num_spans\": 1, \"max\": 704, \"p25\": 704, \"p50\": 704, \"p75\": 704}",
+      "mlflow.source.name": "./pipeline/run.py",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace.sizeBytes": "1954"
+    },
+    "tags": {
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.artifactLocation": "./mlruns/1/traces/tr-021a78c05257ca81eabab16f672c5dc0/artifacts",
+      "mlflow.traceName": "predict"
+    },
+    "request_preview": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+    "response_preview": "{\"raw\": \"{\\n  \\\"category\\\": \\\"declined_card_payment\\\"\\n}\", \"input_tokens\": 183, \"output_tokens\": 15}",
+    "execution_duration_ms": 540
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "Ahp4wFJXyoHqurFvZyxdwA==",
+        "span_id": "iK3k7yOc5ME=",
+        "parent_span_id": null,
+        "name": "predict",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797521530166548807,
+        "end_time_unix_nano": 1797521530706766997,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-021a78c05257ca81eabab16f672c5dc0\"",
+          "mlflow.spanType": "\"LLM\"",
+          "mlflow.spanInputs": "{\"text\": \"I bought something and the money appeared back into my account? Why?\"}",
+          "mlflow.spanOutputs": "{\"raw\": \"{\\n  \\\"category\\\": \\\"declined_card_payment\\\"\\n}\", \"input_tokens\": 183, \"output_tokens\": 15}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}

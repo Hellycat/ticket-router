@@ -1,0 +1,46 @@
+# Откат v2 -> v1 и возврат на v2, 2026-12-17T17:38:13Z
+
+$ scripts/deploy.sh
+Запущен ticket-router:v2, порт 8010
+OK   health: {"status":"ok","llm":"ok"}
+OK   version: {"model_version":"v2","model":"qwen3.8:27b-q4_K_M","model_digest":"25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e","prompt_sha256":"c01d11db57a321f8d9533d5e3fc89d0f1ef086003c924817d2499797c7cb0f81","run_id":"d35ffaaea85843db946bbce3926d64a7","git_commit":"848b9ed328ca237b909a43c0553b0f8e7b349f39","eval_version":"1.0.0","llm_adapter":"ollama"}
+OK   тема: {"category":"declined_card_payment","model_version":"v2","request_id":"6fd87df0e4eb4556b2fbdf3d3cc713fc"}
+OK   версия в ответе: {"category":"other","model_version":"v2","request_id":"8092d8a7d7cd4049a3219c4847529a6e"}
+OK   пустой текст: {"detail":"Текст обращения пуст","request_id":"e3fa19037cb0475d8e88e0a6ae348f4a"}
+Smoke-test пройден: v2
+
+release/current.json: {"version":"v2"}
+MLflow alias champion: v2
+контейнер: ticket-router:v2 sha256:5bbc432a50b7ed13e30feb21695187221db3b69576861bd7af765c6064ed8fee
+
+$ .venv/bin/python -m pipeline.rollback --to v1
+rollback: v2 -> v1. Перезапустите сервис и выполните smoke-test
+
+$ scripts/deploy.sh
+Запущен ticket-router:v1, порт 8010
+OK   health: {"status":"ok","llm":"ok"}
+OK   version: {"model_version":"v1","model":"qwen3.8:27b-q4_K_M","model_digest":"25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e","prompt_sha256":"7764de1cf2f338e68c936a61b0d04ba90d3ed348772bbe05f61f31a4d0c6e1d8","run_id":"662f55bc996e4cb19c304b73f753b21a","git_commit":"848b9ed328ca237b909a43c0553b0f8e7b349f39","eval_version":"1.0.0","llm_adapter":"ollama"}
+OK   тема: {"category":"declined_card_payment","model_version":"v1","request_id":"f340e733b425472484d08612470549b0"}
+OK   версия в ответе: {"category":"other","model_version":"v1","request_id":"ed3d747af69f4f2e8be1938509b0ccef"}
+OK   пустой текст: {"detail":"Текст обращения пуст","request_id":"639e13af8712455eb441019775c64b58"}
+Smoke-test пройден: v1
+
+release/current.json: {"version":"v1"}
+MLflow alias champion: v1
+контейнер: ticket-router:v1 sha256:61bad860cc52738d367da2e78fee7f2affd3e6ad5d7f3ee9701596a0d44cfdce
+
+$ .venv/bin/python -m pipeline.rollback --to v2
+rollback: v1 -> v2. Перезапустите сервис и выполните smoke-test
+
+$ scripts/deploy.sh
+Запущен ticket-router:v2, порт 8010
+OK   health: {"status":"ok","llm":"ok"}
+OK   version: {"model_version":"v2","model":"qwen3.8:27b-q4_K_M","model_digest":"25b843619e944cd0ae6069f94ff4e5e26a16e109ccbc0a66a0f05979ed70098e","prompt_sha256":"c01d11db57a321f8d9533d5e3fc89d0f1ef086003c924817d2499797c7cb0f81","run_id":"d35ffaaea85843db946bbce3926d64a7","git_commit":"848b9ed328ca237b909a43c0553b0f8e7b349f39","eval_version":"1.0.0","llm_adapter":"ollama"}
+OK   тема: {"category":"declined_card_payment","model_version":"v2","request_id":"d941411e228a42e4b06a9ccb114815ad"}
+OK   версия в ответе: {"category":"other","model_version":"v2","request_id":"b03bc53aed934b48a9b98ede47f14e71"}
+OK   пустой текст: {"detail":"Текст обращения пуст","request_id":"a8ce56aecd72413e86fd96e62a087ebf"}
+Smoke-test пройден: v2
+
+release/current.json: {"version":"v2"}
+MLflow alias champion: v2
+контейнер: ticket-router:v2 sha256:5bbc432a50b7ed13e30feb21695187221db3b69576861bd7af765c6064ed8fee
