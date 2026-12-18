@@ -67,12 +67,12 @@ flowchart LR
 ```bash
 git clone https://github.com/Hellycat/ticket-router.git
 cd ticket-router
-python3.12 -m venv .venv
+uv venv --clear --seed --python 3.12 .venv
 .venv/bin/pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Если `venv` сообщает, что нет `ensurepip`, выполните `sudo apt install python3.12-venv` и повторите команду. Без прав администратора: `uv venv --clear --seed --python 3.12 .venv`, остальные команды те же. `--clear` нужен, потому что после ошибки остаётся неполная папка `.venv`. Для `.venv-airflow` так же.
+Этот вариант проверен на чистом клоне. Нужен [uv](https://docs.astral.sh/uv/); `--clear` пересоздаёт `.venv`, если папка осталась от прошлой попытки. Без uv: `python3.12 -m venv .venv` (если нет `ensurepip`, сначала `sudo apt install python3.12-venv`), остальные команды те же.
 
 Модель:
 ```bash
@@ -121,7 +121,7 @@ git diff --stat data eval        # пусто: файлы получились �
 Airflow стоит в отдельном окружении, чтобы его зависимости не мешали проекту.
 
 ```bash
-python3.12 -m venv .venv-airflow
+uv venv --clear --seed --python 3.12 .venv-airflow   # или python3.12 -m venv .venv-airflow
 .venv-airflow/bin/pip install -r requirements-airflow.txt
 scripts/airflow.sh standalone
 ```

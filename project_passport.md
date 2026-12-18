@@ -54,7 +54,7 @@
 | Версия промпта `ticket-router` в Registry | 1 | 2, alias `champion` |
 
 - **Experiment:** `ticket-router`. Заблокированный run degraded: `4d5bf333d1474c559bf940632432982c`.
-- **Артефакты:** `artifacts/runs/<версия>/`: сырые ответы, метрики, матрица ошибок, решение gate. Список runs: `artifacts/runs/mlflow_runs.csv`. Скриншоты: `artifacts/mlflow/`.
+- **Артефакты:** `artifacts/runs/<версия>/`: сырые ответы, метрики, матрица ошибок, решение gate. Список runs: `artifacts/runs/mlflow_runs.csv`. Два последних в нём, `45e45f1d…` и `43885611…`, это повторы candidate: тот же `run_key`, что у v2, версия не создана. Скриншоты: `artifacts/mlflow/`.
 - **Trace запроса v2:** `tr-18681b0bba0dd93e1ee570e562006ee3`, файл `artifacts/runs/candidate/trace.json`.
 
 ## 5. Pipeline и Airflow
@@ -68,7 +68,8 @@
 
 - **DAG:** `ticket_router`, запуск вручную. Протокол и скриншоты: `artifacts/airflow/`.
 - **Успех:** `success_baseline_1741`, `success_candidate_1741`. **Блокировка:** `blocked_degraded_1741`, `publish` не запускался.
-- **Повтор:** `repeat_candidate_1741`. Версия узнана по `run_key`: добавлен run, новой версии нет, файлы выпуска не изменились.
+- **Временная база:** `success_*`, `blocked_*` и `retry_*` запущены с пустыми Registry и `release/`, чтобы показать выпуск с нуля; их run ID (например, v2 из `f9993cd1…`) остались в той базе. Run ID в разделе 4 и в `release/*/metadata.json` взяты из рабочей базы, это те же конфиги и метрики.
+- **Повтор:** `repeat_candidate_1741`, run `45e45f1d…` в рабочей базе. Версия узнана по `run_key`: добавлен run, новой версии нет, файлы выпуска не изменились.
 - **Повторные попытки:** `retry_candidate_1741`, Ollama была недоступна, `prepare` прошёл с четвёртой попытки.
 
 ## 6. Сервис и выпуск
